@@ -1,7 +1,39 @@
+# OS
 .DS_Store
+Thumbs.db
+*.local
+
+# Node
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
 .env
-/node_modules/
+.env.*
+!.env.example
 
 # React Router
-/.react-router/
-/build/
+.react-router/
+build/
+
+# Vite
+dist/
+.vite/
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Testing
+coverage/
+
+# Misc
+*.log
